@@ -41,6 +41,7 @@ DSA journey
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/satvik-77/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/satvik-77/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0682-baseball-game](https://github.com/satvik-77/DSA/tree/master/0682-baseball-game) |
+| [0877-stone-game](https://github.com/satvik-77/DSA/tree/master/0877-stone-game) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/satvik-77/DSA/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1470-shuffle-the-array](https://github.com/satvik-77/DSA/tree/master/1470-shuffle-the-array) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/satvik-77/DSA/tree/master/1700-number-of-students-unable-to-eat-lunch) |
@@ -79,6 +80,7 @@ DSA journey
 |  |
 | ------- |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/satvik-77/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0877-stone-game](https://github.com/satvik-77/DSA/tree/master/0877-stone-game) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/satvik-77/DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Counting
 |  |
@@ -117,4 +119,20 @@ DSA journey
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/satvik-77/DSA/tree/master/0164-maximum-gap) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/satvik-77/DSA/tree/master/0877-stone-game) |
+## Minimax
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/satvik-77/DSA/tree/master/0877-stone-game) |
+## Game Theory
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/satvik-77/DSA/tree/master/0877-stone-game) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/satvik-77/DSA/tree/master/0877-stone-game) |
 <!---LeetCode Topics End-->
