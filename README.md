@@ -30,6 +30,7 @@ DSA journey
 | [0148-sort-list](https://github.com/satvik-77/DSA/tree/master/0148-sort-list) |
 | [0164-maximum-gap](https://github.com/satvik-77/DSA/tree/master/0164-maximum-gap) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/satvik-77/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/satvik-77/DSA/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 ## Merge Sort
 |  |
 | ------- |
@@ -45,6 +46,7 @@ DSA journey
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/satvik-77/DSA/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1470-shuffle-the-array](https://github.com/satvik-77/DSA/tree/master/1470-shuffle-the-array) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/satvik-77/DSA/tree/master/1700-number-of-students-unable-to-eat-lunch) |
+| [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/satvik-77/DSA/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/satvik-77/DSA/tree/master/2341-maximum-number-of-pairs-in-array) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/satvik-77/DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3834-merge-adjacent-equal-elements](https://github.com/satvik-77/DSA/tree/master/3834-merge-adjacent-equal-elements) |
@@ -90,6 +92,7 @@ DSA journey
 |  |
 | ------- |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/satvik-77/DSA/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
+| [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/satvik-77/DSA/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 ## Bracket Sequences
 |  |
 | ------- |
