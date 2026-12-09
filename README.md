@@ -38,6 +38,7 @@ DSA journey
 ## Array
 |  |
 | ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/satvik-77/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0164-maximum-gap](https://github.com/satvik-77/DSA/tree/master/0164-maximum-gap) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/satvik-77/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/satvik-77/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -127,6 +128,7 @@ DSA journey
 ## Dynamic Programming
 |  |
 | ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/satvik-77/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0877-stone-game](https://github.com/satvik-77/DSA/tree/master/0877-stone-game) |
 ## Minimax
 |  |
