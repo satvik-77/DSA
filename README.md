@@ -46,6 +46,7 @@ DSA journey
 | [0877-stone-game](https://github.com/satvik-77/DSA/tree/master/0877-stone-game) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/satvik-77/DSA/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1470-shuffle-the-array](https://github.com/satvik-77/DSA/tree/master/1470-shuffle-the-array) |
+| [1480-running-sum-of-1d-array](https://github.com/satvik-77/DSA/tree/master/1480-running-sum-of-1d-array) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/satvik-77/DSA/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/satvik-77/DSA/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [2256-minimum-average-difference](https://github.com/satvik-77/DSA/tree/master/2256-minimum-average-difference) |
@@ -145,6 +146,7 @@ DSA journey
 ## Prefix Sum
 |  |
 | ------- |
+| [1480-running-sum-of-1d-array](https://github.com/satvik-77/DSA/tree/master/1480-running-sum-of-1d-array) |
 | [2256-minimum-average-difference](https://github.com/satvik-77/DSA/tree/master/2256-minimum-average-difference) |
 | [2270-number-of-ways-to-split-array](https://github.com/satvik-77/DSA/tree/master/2270-number-of-ways-to-split-array) |
 <!---LeetCode Topics End-->
